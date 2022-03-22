@@ -1,5 +1,3 @@
-# Pinakes
-
 Hi there! We're excited to have you as a contributor.
 
 ## Table of contents
