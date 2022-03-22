@@ -1,0 +1,17 @@
+Welcome to the Pinakes wiki!
+
+# Pinakes
+<img src="https://github.com/ansible/pinakes/blob/devel/docs/Map_symbol_museum.png" width="150">
+
+
+Contributing to Pinakes
+--------------
+
+- Refer to the [Contribution guide](./CONTRIBUTING.md)
+- For instructions on setting up your development environment, please view the [Developer installation guide](./DEV_INSTALL.md)
+- To file an issue, please use our [JIRA issues board](https://issues.redhat.com/projects/SSP/issues)
+
+Using Pinakes
+------------
+
+Pinakes is not recommended for production use, but we do have an [installation guide](./INSTALL.md) that may be useful to emulate and/or test out Pinakes in a production-like environment.
