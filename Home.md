@@ -8,7 +8,7 @@ Contributing to Pinakes
 --------------
 
 - Refer to the [Contribution guide](https://github.com/ansible/pinakes/wiki/Contributing-to-Pinakes)
-- For instructions on setting up your development environment, please view the [Developer installation guide](./DEV_INSTALL.md)
+- For instructions on setting up your development environment, please view the [Developer installation guide](https://github.com/ansible/pinakes/wiki/Development-Environment-Setup)
 - To file an issue, please use our [JIRA issues board](https://issues.redhat.com/projects/SSP/issues)
 
 Using Pinakes
