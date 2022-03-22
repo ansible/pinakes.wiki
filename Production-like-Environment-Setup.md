@@ -1,5 +1,4 @@
-# INSTALL
-How to install Pinkaes in a production-like environment. This guide assumes a basic knowledge about networking and systems administration. 
+How to install Pinakes in a production-like environment. This guide assumes a basic knowledge about networking and systems administration. 
 
 ## Components
 - Backend: django application for the REST api
