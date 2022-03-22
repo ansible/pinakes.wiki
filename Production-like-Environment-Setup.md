@@ -9,7 +9,7 @@ How to install Pinakes in a production-like environment. This guide assumes a ba
 - Broker: redis database for the workers
 - Keycloak: provider for authentication and authorization
 
-![arch overview](./docs/catalog-arch.png?raw=true)
+![arch overview](https://github.com/ansible/pinakes/raw/devel/docs/catalog-arch.png?raw=true)
 
 ## Dependencies
 Pinakes acts as a client for the ansible controller (AKA ansible tower). It can work without connectivity to the controller with limited functionality. 
