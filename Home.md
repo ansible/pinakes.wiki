@@ -7,7 +7,7 @@ Welcome to the Pinakes wiki!
 Contributing to Pinakes
 --------------
 
-- Refer to the [Contribution guide](./CONTRIBUTING.md)
+- Refer to the [Contribution guide](https://github.com/ansible/pinakes/wiki/Contributing-to-Pinakes)
 - For instructions on setting up your development environment, please view the [Developer installation guide](./DEV_INSTALL.md)
 - To file an issue, please use our [JIRA issues board](https://issues.redhat.com/projects/SSP/issues)
 
