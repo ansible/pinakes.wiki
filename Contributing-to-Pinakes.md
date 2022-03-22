@@ -16,7 +16,7 @@ Hi there! We're excited to have you as a contributor.
 
 ## Setting up your development environment
 
-Please view the [developer installation guide](./DEV_INSTALL.md)
+Please view the [developer installation guide](https://github.com/ansible/pinakes/wiki/Development-Environment-Setup)
 
 ## What should I work on?
 
