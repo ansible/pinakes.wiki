@@ -14,4 +14,4 @@ Contributing to Pinakes
 Using Pinakes
 ------------
 
-Pinakes is not recommended for production use, but we do have an [installation guide](./INSTALL.md) that may be useful to emulate and/or test out Pinakes in a production-like environment.
+Pinakes is not recommended for production use, but we do have an [installation guide](https://github.com/ansible/pinakes/wiki/Production-like-Environment-Setup) that may be useful to emulate and/or test out Pinakes in a production-like environment.
