@@ -1,7 +1,7 @@
 Welcome to the Pinakes wiki!
 
 # Pinakes
-<img src="https://github.com/ansible/pinakes/blob/devel/docs/Map_symbol_museum.png" width="150">
+<img src="https://raw.githubusercontent.com/ansible/pinakes/2601e64328b816b26852a7a24e24945398176661/docs/logo-masthead.svg"/>
 
 
 Contributing to Pinakes
