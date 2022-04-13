@@ -1,6 +1,5 @@
 Welcome to the Pinakes wiki!
 
-# Pinakes
 <img src="https://raw.githubusercontent.com/ansible/pinakes/2601e64328b816b26852a7a24e24945398176661/docs/logo-masthead.svg"/>
 
 
